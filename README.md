@@ -34,8 +34,8 @@ Expense claim review skill: reconciles claim lines against a vendor table and wr
 
 ## dataset-qa-kit
 
-数据集质检技能：检查 JSONL 训练与评估样本的重复、空值、字段格式与标签分布，并生成 Markdown 质检报告。
+dataset-qa-kit: 对 JSONL 训练/评估样本做重复、空值、字段格式与标签分布检查，并生成 Markdown 质检报告。
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0012-p145)
+[Skill 仓库](https://github.com/chymbyted/skill-r0012-p156)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0012-p145/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0012-p156/releases/latest/download/skill.zip)
