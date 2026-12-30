@@ -16,3 +16,11 @@ access-log-review：把本地 Web 访问日志（access log）汇总成 Markdown
 [Skill 仓库](https://github.com/chymbyted/skill-r0012-p72)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0012-p72/releases/latest/download/skill.zip)
+
+## expense-claim-review
+
+报销单据核对：把报销明细 CSV 与供应商/费用科目对照表逐笔核对，输出 Markdown 核对报告（需复核项、合计金额）。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0012-p92)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0012-p92/releases/latest/download/skill.zip)
