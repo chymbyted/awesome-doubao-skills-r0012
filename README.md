@@ -19,12 +19,11 @@ access-log-review：把本地 Web 访问日志（access log）汇总成 Markdown
 
 ## expense-claim-review
 
-报销单据核对：把报销明细 CSV 与供应商/费用科目对照表逐笔核对，输出 Markdown 核对报告（需复核项、合计金额）。
+Expense claim review skill: reconciles claim lines against a vendor table and writes a Markdown review report.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0012-p92)
+[Skill 仓库](https://github.com/chymbyted/skill-r0012-p128)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0012-p92/releases/latest/download/skill.zip)
-
+[安装 Skill](https://github.com/chymbyted/skill-r0012-p128/releases/latest/download/skill.zip)
 ## vault-indexer
 
 把本地资料目录盘成索引报表（index-report.md + index.csv），递归盘点、按类型与分类统计、只读不改原文件
