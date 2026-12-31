@@ -39,3 +39,11 @@ JSONL 训练与评估样本质量检查：重复、空值、字段格式与标�
 [Skill 仓库](https://github.com/chymbyted/skill-r0012-p183)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0012-p183/releases/latest/download/skill.zip)
+
+## chat-archive-digest
+
+整理手机导出的聊天记录与联系人清单，生成本地年度回顾 Markdown（会话概览、发言排行、月度分布、联系人对照）。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0012-p205)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0012-p205/releases/latest/download/skill.zip)
