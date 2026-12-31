@@ -44,6 +44,6 @@ JSONL 训练与评估样本质量检查：重复、空值、字段格式与标�
 
 把手机导出的群聊记录整理成年度回顾 Markdown 的本地技能：读会话列表 JSON、每条消息一行的聊天记录 txt 与联系人 CSV，生成会话概览、发言排行、月度分布、联系人对照四节报告
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0012-p249)
+[Skill 仓库](https://github.com/chymbyted/skill-r0012-p282)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0012-p249/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0012-p282/releases/latest/download/skill.zip)
