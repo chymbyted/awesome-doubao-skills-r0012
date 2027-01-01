@@ -46,3 +46,11 @@ JSONL 标注样本质量检查：按项目标注口径统计重复、空字段�
 [Skill 仓库](https://github.com/chymbyted/skill-r0012-p282)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0012-p282/releases/latest/download/skill.zip)
+
+## lot-release-kit
+
+出场检验判定与批次放行台账登记技能：逐件按规格限判定、算批合格率、给出 RELEASE/HOLD 判定并出具放行评审、登记放行台账、放行时出具放行通知单
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0012-p307)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0012-p307/releases/latest/download/skill.zip)
